@@ -19,7 +19,7 @@ This repository is the smart-contract suite. It is unaudited. Use at your own ri
 - Seeds **single-sided** liquidity (the launch token only) at a target opening FDV of about **$4,000**
 - Locks that position in the hook (no LP withdraw, no extra LP from others)
 - Charges a **1%** swap fee in the paired asset
-- Splits that 1% **30% creator / 70% platform**
+- Splits that 1% **70% creator / 30% platform**
 - Optional opening **anti-snipe**: total fee starts at 99% and decays to 1% over 20 seconds (extra above 1% goes to the platform)
 - Enforces a vanity B20 suffix on new tokens (currently **`ca7`**, owner-changeable)
 - Stores optional token metadata (image, site, socials) on the factory
