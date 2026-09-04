@@ -84,8 +84,8 @@ Defaults on this deploy (owner can change **future** launches with `setFeeDefaul
 | Setting | Value |
 | --- | --- |
 | Base swap fee | 100 bps (1%) of the quote notional |
-| Creator share of the 1% | 30% |
-| Platform share of the 1% | 70% |
+| Creator share of the 1% | 70% |
+| Platform share of the 1% | 30% |
 | Anti-snipe start | 9900 bps (99%) |
 | Anti-snipe window | 20 seconds |
 | Anti-snipe surplus | 100% to platform |
